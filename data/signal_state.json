@@ -1,27 +1,27 @@
 {
   "2330.TW|ma_cross|{\"fast\": 20, \"slow\": 60}": {
     "signal": 0,
-    "date": "2026-12-03",
-    "price": 2325.0
+    "date": "2026-12-02",
+    "price": 2310.0
   },
   "0050.TW|breakout|{\"inN\": 20, \"outN\": 10}": {
     "signal": 0,
-    "date": "2026-12-03",
-    "price": 99.15
+    "date": "2026-12-02",
+    "price": 97.3
   },
   "SPY|seasonal|{\"months\": [11, 12, 1, 2, 3, 4]}": {
     "signal": 1,
-    "date": "2026-12-02",
-    "price": 738.86
+    "date": "2026-12-03",
+    "price": 739.27
   },
   "QQQ|momentum|{\"lookback\": 120}": {
     "signal": 0,
-    "date": "2026-12-02",
-    "price": 666.26
+    "date": "2026-12-03",
+    "price": 672.16
   },
   "006208.TW|rsi_pullback|{\"buyLv\": 30, \"maLen\": 200, \"rsiLen\": 14, \"tpLv\": 70}": {
     "signal": 0,
-    "date": "2026-12-03",
-    "price": 223.2
+    "date": "2026-12-02",
+    "price": 219.5
   }
 }
