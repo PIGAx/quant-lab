@@ -6,22 +6,22 @@
   },
   "0050.TW|breakout|{\"inN\": 20, \"outN\": 10}": {
     "signal": 0,
-    "date": "2026-12-17",
-    "price": 89.95
+    "date": "2026-12-16",
+    "price": 86.5
   },
   "SPY|seasonal|{\"months\": [11, 12, 1, 2, 3, 4]}": {
     "signal": 1,
-    "date": "2026-12-16",
-    "price": 696.15
+    "date": "2026-12-17",
+    "price": 719.14
   },
   "QQQ|momentum|{\"lookback\": 120}": {
     "signal": 0,
-    "date": "2026-12-16",
-    "price": 638.94
+    "date": "2026-12-17",
+    "price": 667.39
   },
   "006208.TW|rsi_pullback|{\"buyLv\": 30, \"maLen\": 200, \"rsiLen\": 14, \"tpLv\": 70}": {
     "signal": 0,
-    "date": "2026-12-17",
-    "price": 202.15
+    "date": "2026-12-16",
+    "price": 194.25
   }
 }
