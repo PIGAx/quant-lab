@@ -7,21 +7,21 @@
   "0050.TW|breakout|{\"inN\": 20, \"outN\": 10}": {
     "signal": 0,
     "date": "2026-12-31",
-    "price": 90.7
+    "price": 90.9
   },
   "SPY|seasonal|{\"months\": [11, 12, 1, 2, 3, 4]}": {
     "signal": 1,
-    "date": "2026-12-29",
-    "price": 736.27
+    "date": "2026-12-30",
+    "price": 729.61
   },
   "QQQ|momentum|{\"lookback\": 120}": {
     "signal": 0,
-    "date": "2026-12-29",
-    "price": 674.72
+    "date": "2026-12-30",
+    "price": 669.63
   },
   "006208.TW|rsi_pullback|{\"buyLv\": 30, \"maLen\": 200, \"rsiLen\": 14, \"tpLv\": 70}": {
     "signal": 0,
     "date": "2026-12-31",
-    "price": 203.9
+    "price": 204.15
   }
 }
